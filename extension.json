@@ -90,6 +90,7 @@
 	},
 	"config": {
 		"DiscourseIntegrationNamespaceIndex": {"value": 844},
+		"DiscourseIntegrationHideDiscussionsZone": {"value": false, "description": "Masque la zone de discussion (forum) des pages, par exemple pour laisser sa place à une campagne"},
 		"DiscourseIntegrationAllowedNamespaces" : {"value": null},
 		"DiscourseIntegrationUserRealNamePropertyName" : {"value": null},
 		"DiscourseAPIKey" : {"value": null},

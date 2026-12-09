@@ -64,6 +64,12 @@ var DiscourseIntegration_controller = ( function () {
 
 			$( '.label-community-count' ).html(mw.msg('discourseintegration-ask-question'));
 
+			// The forum zone can be switched off (e.g. during a campaign that uses its space),
+			// see $wgDiscourseIntegrationHideDiscussionsZone
+			var hideDiscussionsZone = mw.config.get('DiscourseIntegration').HideDiscussionsZone;
+			if (hideDiscussionsZone)
+				return;
+
 			$( '.footer-discuss-button' ).removeClass('d-none');
 			$( '.interaction-discussions' ).removeClass('d-none');
 

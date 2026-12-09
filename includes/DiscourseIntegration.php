@@ -94,6 +94,7 @@ class DiscourseIntegration {
 		$params = [];
 
 		$params['DiscourseURL'] = $GLOBALS['wgDiscourseURL'];
+		$params['HideDiscussionsZone'] = (bool)$GLOBALS['wgDiscourseIntegrationHideDiscussionsZone'];
 
 		$output->addJsConfigVars( 'DiscourseIntegration', $params );
 		$output->addModules( ['ext.DiscourseIntegration'] );
